@@ -12,7 +12,7 @@ Complete every check before publishing a skill. Items marked REQUIRED must pass;
 - [ ] `description` field is wrapped in single quotes in YAML
 - [ ] All referenced files exist (check every relative link in SKILL.md)
 - [ ] All bundled assets are under 5MB each
-- [ ] SKILL.md body is under 500 lines (target: 100-300)
+- [ ] SKILL.md body is under 400 lines (target: 100-300)
 
 ## Description Quality Checks (REQUIRED)
 
@@ -73,7 +73,7 @@ Write 5 realistic user prompts that should activate this skill:
 | PR base branch is `staged` (not `main`) | ☐ |
 | `docs/README.skills.md` updated (directly or via `npm run build`) | ☐ |
 | `npm run build` completed successfully | ☐ |
-| `bash eng/fix-line-endings.sh` completed | ☐ |
+| `bash scripts/fix-line-endings.sh` completed | ☐ |
 | All REQUIRED checks above pass | ☐ |
 | Trigger test passes (4/5+) | ☐ |
 | Anti-pattern audit clean | ☐ |

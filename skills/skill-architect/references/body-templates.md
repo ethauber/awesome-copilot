@@ -6,7 +6,7 @@ Complete SKILL.md body templates for common skill types. Copy the appropriate te
 
 Use for skills that guide the agent through a multi-step process.
 
-```markdown
+````markdown
 ---
 name: {skill-name}
 description: '{[WHAT]. Use when [WHEN triggers]. Triggers: [KEYWORDS].}'
@@ -72,7 +72,7 @@ description: '{[WHAT]. Use when [WHEN triggers]. Triggers: [KEYWORDS].}'
 
 - [{Reference name}](./references/{file}.md) — {What it contains}
 - [{Reference name}](./references/{file}.md) — {What it contains}
-```
+````
 
 ---
 
@@ -80,7 +80,7 @@ description: '{[WHAT]. Use when [WHEN triggers]. Triggers: [KEYWORDS].}'
 
 Use for skills that examine existing code or artifacts and produce reports.
 
-```markdown
+````markdown
 ---
 name: {skill-name}
 description: '{[Analysis type] for [domain]. Use when asked to review, audit, check, validate [aspects]. Covers [categories]. Never modifies code. Triggers: [KEYWORDS].}'
@@ -162,7 +162,7 @@ Present findings in this format:
 
 - [{Patterns reference}](./references/{file}.md)
 - [{Categories reference}](./references/{file}.md)
-```
+````
 
 ---
 
@@ -170,7 +170,7 @@ Present findings in this format:
 
 Use for skills that produce new files or projects from scratch.
 
-```markdown
+````markdown
 ---
 name: {skill-name}
 description: '{Generate [artifact] for [context]. Use when asked to create, scaffold, generate, set up, or initialize [artifact]. Supports [variations]. Triggers: [KEYWORDS].}'
@@ -242,7 +242,7 @@ For each file in the output structure:
 ## Templates
 
 See [templates/](./templates/) for starter scaffolds that this skill extends.
-```
+````
 
 ---
 
@@ -250,7 +250,7 @@ See [templates/](./templates/) for starter scaffolds that this skill extends.
 
 Use for skills that teach or guide users rather than producing code.
 
-```markdown
+````markdown
 ---
 name: {skill-name}
 description: '{[Teaching approach] for [audience]. Guides through [methodology]. Use when users say [trigger phrases]. Never gives direct answers — guides through questions. Triggers: [KEYWORDS].}'
@@ -291,4 +291,4 @@ When the user asks a question:
 ## Trigger Phrases
 
 {Comprehensive list of phrases that should activate this skill}
-```
+````
